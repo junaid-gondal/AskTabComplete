@@ -1,0 +1,4 @@
+langchain-core>=1,<2
+langchain-ollama>=1,<2
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
